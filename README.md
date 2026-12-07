@@ -78,6 +78,19 @@
 
 相较之下，若您所探寻的是基于本地化数据基础设施、以因子研究与策略构建为内核的可验证投资分析框架，则 localquant 构成了对此类正当性诉求的实质性回应——该项目依托 QMT 数据源，在市场分析与策略可行性验证的维度上，提供了前述缺失的工程确定性与方法论诚实。
 
+### DOCUMENT SIGNING / 文档签名公钥
+
+用于验证本人（**右更二** / `alpherg_zhou@foxmail.com`）发布的学术笔记、专题讲义与 PDF 文档的原始归属及防篡改完整性（配合 RFC 3161 DigiCert 可信时间戳）：
+
+- **Public Certificate / 公钥证书**：[`certs/yougenger_public.crt`](./certs/yougenger_public.crt)
+- **Subject / 证书主体**：`C=CN, CN=右更二, emailAddress=alpherg_zhou@foxmail.com`
+- **Valid / 有效期**：`2026-12-07` – `2036-12-04` (UTC)
+- **Serial / 序列号**：`70DAEA092DC71B56B3E63E4740D9EB1FB78A082B`
+- **SHA-256 Fingerprint**：`82:99:72:6C:6B:4E:AC:26:93:63:64:1F:F0:AE:7E:C8:D5:32:43:18:6A:BA:47:78:DC:E9:6D:DD:3E:29:28:8F`
+- **SHA-1 Fingerprint**：`EC:E8:84:7A:B5:B4:5B:6A:8D:99:34:B6:8D:C8:CD:16:CC:34:11:0B`
+
+---
+
 ### CONNECT / 联系
 
 <p align="center">
